@@ -70,6 +70,7 @@ export const projects: Project[] = [
     description:
       'Une adaptation du jeu 2048 réalisée en équipe, avec un mode multijoueur et une personnalisation des couleurs.',
     category: 'informatique',
+    context: 'Nous avons réalisé ce projet à trois en algorithmique et programmation. Le but était d’apprendre à coder le jeu 2048 en python et de pouvoir faire une version multi-joueur et changer le thème couleur',
     technologies: ['Python', 'Algorithmique'],
   },
   {
