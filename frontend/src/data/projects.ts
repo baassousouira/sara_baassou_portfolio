@@ -38,10 +38,10 @@ export const projects: Project[] = [
       'POO',
       'Adobe Illustrator',
     ],
-    image: '/images/labyrinthe/labyrinthe_1.webp',
+    image: '/images/labyrinthe/accueil.webp',
 
     gallery: [
-      '/images/labyrinthe/labyrinthe_ accueil.webp',
+      '/images/labyrinthe/accueil.webp',
       '/images/labyrinthe/labyrinthe_2.webp',
       '/images/labyrinthe/labyrinthe_3.webp',
       '/images/labyrinthe/labyrinthe_gagne.webp',
@@ -72,6 +72,15 @@ export const projects: Project[] = [
     category: 'informatique',
     context: 'Nous avons réalisé ce projet à trois en algorithmique et programmation. Le but était d’apprendre à coder le jeu 2048 en python et de pouvoir faire une version multi-joueur et changer le thème couleur',
     technologies: ['Python', 'Algorithmique'],
+
+    image: '/images/2048/accueil.webp',
+
+    gallery: [
+      '/images/2048/joueur1.webp',
+      '/images/2048/joueur2.webp',
+      '/images/2048/multi_joueurs.webp',
+      '/images/2048/couleurs.webp',
+    ],
   },
   {
     id: 'healthy-pet',
@@ -80,6 +89,16 @@ export const projects: Project[] = [
       'Une application Android imaginée pour aider à organiser son temps avec son animal domestique.',
     category: 'informatique',
     technologies: ['Java', 'Android Studio'],
+
+    image: '/images/healthyPet/accueil.webp',
+
+    gallery: [
+      '/images/healthyPet/views1.webp',
+      '/images/healthyPet/views2.webp',
+      '/images/healthyPet/views3.webp',
+      '/images/healthyPet/views4.webp',
+      '/images/healthyPet/assets.webp',
+    ],
   },
   {
     id: 'viqthor',
@@ -116,5 +135,14 @@ export const projects: Project[] = [
     description: 'Une série de photographies consacrées à la nature.',
     category: 'personnels',
     technologies: [],
+
+    gallery: [
+      '/images/fleures/fleur1.webp',
+      '/images/fleures/fleur2.webp',
+      '/images/fleures/fleur3.webp',
+      '/images/fleures/fleur4.webp',
+      '/images/fleures/.webp',
+    ],
+    
   },
 ];
