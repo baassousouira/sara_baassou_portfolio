@@ -1,4 +1,4 @@
-name: Deploy to GitHb Pages
+name: Deploy to GitHub Pages
 
 on:
   push:
@@ -20,22 +20,25 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      
-      - run: npm install
-      - run: npm run build
 
-      - uses: action/upload-pages-artifact@v3
+      - run: npm install
+        working-directory: frontend
+
+      - run: npm run build
+        working-directory: frontend
+
+      - uses: actions/upload-pages-artifact@v3
         with:
-          path: ./dist
-  
-  deploy: 
+          path: ./frontend/dist
+
+  deploy:
     needs: build
     runs-on: ubuntu-latest
 
-  environment:
-    name: github-pages
-    url: ${{ steps.deployment.outpur.pages_url }}
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
 
-  steps:
-    - id: deployment
-      uses: actions/deploy-pages@v4
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
