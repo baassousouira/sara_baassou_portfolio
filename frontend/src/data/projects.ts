@@ -38,7 +38,8 @@ export const projects: Project[] = [
       'POO',
       'Adobe Illustrator',
     ],
-    image: '${import.meta.env.BASE_URL}images/labyrinthe/accueil.webp',
+    //image: '${import.meta.env.BASE_URL}images/labyrinthe/accueil.webp',
+    image: '/sara_baassou_portfolio/frontend/public/images/labyrinthe/accueil.webp',
 
     gallery: [
       '${import.meta.env.BASE_URL}images/labyrinthe/accueil.webp',
