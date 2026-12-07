@@ -21,24 +21,28 @@ jobs:
         with:
           node-version: 20
 
-      - run: npm install
+      - name: Install dependencies
         working-directory: frontend
+        run: npm install
 
-      - run: npm run build
+      - name: Build project
         working-directory: frontend
+        run: npm run build
 
-      - uses: actions/upload-pages-artifact@v3
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
         with:
-          path: ./frontend/dist
+          path: frontend/dist
 
   deploy:
-    needs: build
-    runs-on: ubuntu-latest
-
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
 
+    needs: build
+    runs-on: ubuntu-latest
+
     steps:
-      - id: deployment
+      - name: Deploy to GitHub Pages
+        id: deployment
         uses: actions/deploy-pages@v4
