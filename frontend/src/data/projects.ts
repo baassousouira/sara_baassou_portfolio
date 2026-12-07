@@ -136,12 +136,14 @@ export const projects: Project[] = [
     category: 'personnels',
     technologies: [],
 
+    image: `${import.meta.env.BASE_URL}images/fleures/fleur2.png`,
+
     gallery: [
-      `${import.meta.env.BASE_URL}images/fleures/fleur1.webp`,
-      `${import.meta.env.BASE_URL}images/fleures/fleur2.webp`,
-      `${import.meta.env.BASE_URL}images/fleures/fleur3.webp`,
-      `${import.meta.env.BASE_URL}images/fleures/fleur4.webp`,
-      `${import.meta.env.BASE_URL}images/fleures/fleur5.webp`,
+      `${import.meta.env.BASE_URL}images/fleures/fleur1.png`,
+      `${import.meta.env.BASE_URL}images/fleures/fleur2.png`,
+      `${import.meta.env.BASE_URL}images/fleures/fleur3.png`,
+      `${import.meta.env.BASE_URL}images/fleures/fleur4.png`,
+      `${import.meta.env.BASE_URL}images/fleures/fleur5.png`,
     ],
     
   },
