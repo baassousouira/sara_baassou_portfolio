@@ -38,13 +38,13 @@ export const projects: Project[] = [
       'POO',
       'Adobe Illustrator',
     ],
-    image: '/images/labyrinthe/accueil.webp',
+    image: '${import.meta.env.BASE_URL}images/labyrinthe/accueil.webp',
 
     gallery: [
-      '/images/labyrinthe/accueil.webp',
-      '/images/labyrinthe/labyrinthe_2.webp',
-      '/images/labyrinthe/labyrinthe_3.webp',
-      '/images/labyrinthe/labyrinthe_gagne.webp',
+      '${import.meta.env.BASE_URL}images/labyrinthe/accueil.webp',
+      '${import.meta.env.BASE_URL}images/labyrinthe/labyrinthe_2.webp',
+      '${import.meta.env.BASE_URL}images/labyrinthe/labyrinthe_3.webp',
+      '${import.meta.env.BASE_URL}images/labyrinthe/labyrinthe_gagne.webp',
     ],
 
     context:
@@ -73,13 +73,13 @@ export const projects: Project[] = [
     context: 'Nous avons réalisé ce projet à trois en algorithmique et programmation. Le but était d’apprendre à coder le jeu 2048 en python et de pouvoir faire une version multi-joueur et changer le thème couleur',
     technologies: ['Python', 'Algorithmique'],
 
-    image: '/images/2048/accueil.webp',
+    image: '${import.meta.env.BASE_URL}images/2048/accueil.webp',
 
     gallery: [
-      '/images/2048/joueur1.webp',
-      '/images/2048/joueur2.webp',
-      '/images/2048/multi_joueurs.webp',
-      '/images/2048/couleurs.webp',
+      '${import.meta.env.BASE_URL}images/2048/joueur1.webp',
+      '${import.meta.env.BASE_URL}images/2048/joueur2.webp',
+      '${import.meta.env.BASE_URL}images/2048/multi_joueurs.webp',
+      '${import.meta.env.BASE_URL}images/2048/couleurs.webp',
     ],
   },
   {
@@ -90,14 +90,14 @@ export const projects: Project[] = [
     category: 'informatique',
     technologies: ['Java', 'Android Studio'],
 
-    image: '/images/healthyPet/accueil.webp',
+    image: '${import.meta.env.BASE_URL}images/healthyPet/accueil.webp',
 
     gallery: [
-      '/images/healthyPet/views1.webp',
-      '/images/healthyPet/views2.webp',
-      '/images/healthyPet/views3.webp',
-      '/images/healthyPet/views4.webp',
-      '/images/healthyPet/assets.webp',
+      '${import.meta.env.BASE_URL}images/healthyPet/views1.webp',
+      '${import.meta.env.BASE_URL}images/healthyPet/views2.webp',
+      '${import.meta.env.BASE_URL}images/healthyPet/views3.webp',
+      '${import.meta.env.BASE_URL}images/healthyPet/views4.webp',
+      '${import.meta.env.BASE_URL}images/healthyPet/assets.webp',
     ],
   },
   {
@@ -137,11 +137,11 @@ export const projects: Project[] = [
     technologies: [],
 
     gallery: [
-      '/images/fleures/fleur1.webp',
-      '/images/fleures/fleur2.webp',
-      '/images/fleures/fleur3.webp',
-      '/images/fleures/fleur4.webp',
-      '/images/fleures/.webp',
+      '${import.meta.env.BASE_URL}images/fleures/fleur1.webp',
+      '${import.meta.env.BASE_URL}images/fleures/fleur2.webp',
+      '${import.meta.env.BASE_URL}images/fleures/fleur3.webp',
+      '${import.meta.env.BASE_URL}images/fleures/fleur4.webp',
+      '${import.meta.env.BASE_URL}images/fleures/.webp',
     ],
     
   },
