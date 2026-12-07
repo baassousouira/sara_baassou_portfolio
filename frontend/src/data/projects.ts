@@ -141,7 +141,7 @@ export const projects: Project[] = [
       `${import.meta.env.BASE_URL}images/fleures/fleur2.webp`,
       `${import.meta.env.BASE_URL}images/fleures/fleur3.webp`,
       `${import.meta.env.BASE_URL}images/fleures/fleur4.webp`,
-      `${import.meta.env.BASE_URL}images/fleures/.webp`,
+      `${import.meta.env.BASE_URL}images/fleures/fleur5.webp`,
     ],
     
   },
