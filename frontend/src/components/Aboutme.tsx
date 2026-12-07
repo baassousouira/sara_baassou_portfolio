@@ -1,110 +1,105 @@
-
-const experiences = [
-    "Projets de design scolaires professionnalisants",
-    "Engagement associatif auprès de personnes en difficulté",
-    "Projets informatiques",
-];
-  
-const softSkills = [
-    "Travail en équipe",
-    "Capacité d'écoute",
-    "Capacité de flexibilité",
-    "Facilitation de groupe",
-];
-  
 function About() {
-    return (
-      <section id="apropos" className="section about">
-        <div className="about-container">
-  
-          {/* Introduction */}
-          <div className="about-heading">
-            <span className="about-eyebrow">
-              01 / Faisons connaissance
-            </span>
-  
-            <h2>À propos de moi</h2>
-  
-            <p className="about-intro">
-              Mon intérêt pour la programmation et mon attrait
-              pour les arts manuels m'ont poussée vers une
-              formation atypique mêlant ingénierie et design
-              dans une école pour le vivant.
-            </p>
-  
-            <p className="about-description">
-              Je souhaite mettre mes compétences au service
-              du vivant, notamment à travers le développement
-              Full Stack, tout en associant, lorsque c'est
-              possible, le graphisme et la créativité.
-            </p>
-          </div>
-  
-          {/* Grille de présentation */}
-          <div className="about-grid">
-  
-            <article className="about-card">
-              <span className="about-card-number">01</span>
-              <h3>Compétences</h3>
-  
-              <div className="about-tags">
-                <span>Informatique</span>
-                <span>Design</span>
-                <span>Programmation</span>
-                <span>Arts manuels</span>
-              </div>
-            </article>
-  
-            <article className="about-card">
-              <span className="about-card-number">02</span>
-              <h3>Expérience</h3>
-  
-              <ul className="about-list">
-                {experiences.map((experience) => (
-                  <li key={experience}>{experience}</li>
-                ))}
-              </ul>
-            </article>
-  
-            <article className="about-card">
-              <span className="about-card-number">03</span>
-              <h3>Langues</h3>
-  
-              <ul className="about-languages">
-                <li>
-                  <span>Français</span>
-                  <strong>Langue maternelle</strong>
-                </li>
-                <li>
-                  <span>Arabe</span>
-                  <strong>Langue natale</strong>
-                </li>
-                <li>
-                  <span>Anglais</span>
-                  <strong>B2</strong>
-                </li>
-                <li>
-                  <span>Espagnol</span>
-                  <strong>A2</strong>
-                </li>
-              </ul>
-            </article>
-  
-            <article className="about-card">
-              <span className="about-card-number">04</span>
-              <h3>Soft skills</h3>
-  
-              <ul className="about-list">
-                {softSkills.map((skill) => (
-                  <li key={skill}>{skill}</li>
-                ))}
-              </ul>
-            </article>
-  
-          </div>
+  return (
+    <section id="apropos" className="section about">
+      <div className="about-container">
+
+        {/* Introduction */}
+        <div className="about-heading">
+          <span className="about-eyebrow">
+            01 / Faisons connaissance
+          </span>
+
+          <h2>À propos de moi</h2>
+
+          <p className="about-intro">
+            Mon intérêt pour le développement logiciel et la conception
+            centrée utilisateur m'ont conduite vers un double cursus
+            alliant ingénierie informatique et design global.
+          </p>
+
+          <p className="about-description">
+            J'aime concevoir des solutions numériques utiles, en
+            combinant développement Full Stack, réflexion UX/UI et
+            créativité pour répondre à des besoins concrets.
+          </p>
         </div>
-      </section>
-    );
+
+        {/* Grille de présentation */}
+        <div className="about-grid">
+
+          <article className="about-card">
+            <span className="about-card-number">01</span>
+            <h3>Compétences</h3>
+            <div className="about-tags">
+              <span>Développement Web</span>
+              <span>Développement Logiciel</span>
+              <span>UI/UX Design</span>
+              <span>Bases de données</span>
+              <span>Systèmes embarqués</span>
+              <span>Gestion de projet Agile</span>
+              <span>Design centré utilisateur</span>
+            </div>
+          </article>
+
+          <article className="about-card">
+            <span className="about-card-number">02</span>
+            <h3>Technologies</h3>
+            <div className="about-tags">
+              <span>Python</span>
+              <span>C++</span>
+              <span>JavaScript</span>
+              <span>React</span>
+              <span>Django</span>
+              <span>SQL</span>
+              <span>Git</span>
+              <span>MySQL</span>
+              <span>Figma</span>
+              <span>Raspberry Pi</span>
+              <span>HTML/CSS</span>
+            </div>
+          </article>
+
+          <article className="about-card">
+            <span className="about-card-number">03</span>
+            <h3>Langues</h3>
+
+            <ul className="about-languages">
+              <li>
+                <span>Français</span>
+                <strong>Langue maternelle</strong>
+              </li>
+              <li>
+                <span>Arabe marocain
+                </span>
+                <strong>Bilingue</strong>
+              </li>
+              <li>
+                <span>Anglais</span>
+                <strong>B2</strong>
+              </li>
+              <li>
+                <span>Espagnol</span>
+                <strong>A1</strong>
+              </li>
+            </ul>
+          </article>
+
+          <article className="about-card">
+            <span className="about-card-number">04</span>
+            <h3>Technologies</h3>
+            <div className="about-tags">
+              <span>Travail en équipe</span>
+              <span>Écoute active</span>
+              <span>Adaptabilité</span>
+              <span>Facilitation de groupe</span>
+              <span>Esprit d'analyse</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  );
 }
-  
+
 export default About;  
